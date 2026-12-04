@@ -55,6 +55,13 @@
    "stack": 10.0,
    "status": "climbing",
    "rungs": []
+  },
+  {
+   "week": 4,
+   "monday": "2026-11-30",
+   "stack": 10.0,
+   "status": "climbing",
+   "rungs": []
   }
  ]
 }
