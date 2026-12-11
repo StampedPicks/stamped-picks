@@ -1,15 +1,5 @@
 {
   "done": {
-    "card:americanfootball_nfl:2026-11-18:night": "2026-11-18T23:45:50.631421+00:00",
-    "card:mma_mixed_martial_arts:2026-11-19": "2026-11-19T01:56:07.689772+00:00",
-    "grade:2026-11-19": "2026-11-19T11:49:38.256353+00:00",
-    "card:americanfootball_nfl:2026-11-19:early": "2026-11-19T14:04:06.729485+00:00",
-    "daily:2026-11-19": "2026-11-19T16:50:14.897979+00:00",
-    "hype:americanfootball_nfl:2026-11-20": "2026-11-19T17:42:46.386827+00:00",
-    "hype:mma_mixed_martial_arts:2026-11-20": "2026-11-19T17:42:46.386827+00:00",
-    "reminder:mma_mixed_martial_arts:2026-11-19": "2026-11-19T17:42:46.386827+00:00",
-    "card:americanfootball_nfl:2026-11-19:late": "2026-11-19T18:37:03.051861+00:00",
-    "card:americanfootball_nfl:2026-11-19:night": "2026-11-19T23:04:44.130201+00:00",
     "card:mma_mixed_martial_arts:2026-11-20": "2026-11-20T01:46:24.804866+00:00",
     "grade:2026-11-20": "2026-11-20T11:38:08.296087+00:00",
     "card:americanfootball_nfl:2026-11-20:early": "2026-11-20T14:45:16.173771+00:00",
@@ -94,7 +84,9 @@
     "hype:americanfootball_nfl:2026-12-10": "2026-12-09T18:48:57.732795+00:00",
     "card:americanfootball_nfl:2026-12-09:late": "2026-12-09T18:48:57.732795+00:00",
     "hype:mma_mixed_martial_arts:2026-12-10": "2026-12-09T18:48:57.732795+00:00",
-    "reminder:mma_mixed_martial_arts:2026-12-09": "2026-12-09T18:48:57.732795+00:00"
+    "reminder:mma_mixed_martial_arts:2026-12-09": "2026-12-09T18:48:57.732795+00:00",
+    "card:americanfootball_nfl:2026-12-10:night": "2026-12-11T01:09:39.661613+00:00",
+    "card:mma_mixed_martial_arts:2026-12-11": "2026-12-11T01:09:39.661613+00:00"
   },
   "pregame": {
     "13": true,
@@ -140,7 +132,8 @@
     "53": true,
     "54": true,
     "55": true,
-    "60": true
+    "60": true,
+    "62": true
   },
   "closed": {
     "13": true,
@@ -174,7 +167,9 @@
     "49": true,
     "54": true,
     "55": true,
-    "60": true
+    "60": true,
+    "61": true,
+    "62": true
   },
   "live": {
     "13": [
@@ -731,6 +726,14 @@
     "daily61": {
       "main": "2130736496550522991",
       "last": "2130736500971393446"
+    },
+    "americanfootball_nfl|2026-12-10|night": {
+      "main": "2131194685322616874",
+      "last": "2131194705216164224"
+    },
+    "americanfootball_nfl|2026-12-10|night|slate": {
+      "main": "2131194695846105293",
+      "last": "2131194695846105293"
     }
   },
   "parlays_posted": [
@@ -751,7 +754,9 @@
     "americanfootball_nfl|2026-11-16|night",
     "2026-11-16",
     "americanfootball_nfl|2026-12-06|night",
-    "2026-12-06"
+    "2026-12-06",
+    "americanfootball_nfl|2026-12-10|night",
+    "2026-12-10"
   ],
   "injuries": {
     "_last": {
@@ -792,10 +797,11 @@
     "americanfootball_nfl|2026-11-15|early",
     "americanfootball_nfl|2026-11-15|night",
     "americanfootball_nfl|2026-11-16|night",
-    "americanfootball_nfl|2026-12-06|night"
+    "americanfootball_nfl|2026-12-06|night",
+    "americanfootball_nfl|2026-12-10|night"
   ],
   "engage": {
-    "last": "2026-12-07T01:06:52Z",
+    "last": "2026-12-11T01:09:39Z",
     "done": [
       "2117366413358944719",
       "2117388313942274421",
