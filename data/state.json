@@ -60,7 +60,12 @@
     "hype:mma_mixed_martial_arts:2026-12-17": "2026-12-16T18:13:40.343959+00:00",
     "reminder:mma_mixed_martial_arts:2026-12-16": "2026-12-16T18:13:40.343959+00:00",
     "card:americanfootball_nfl:2026-12-16:night": "2026-12-17T00:08:10.702804+00:00",
-    "grade:2026-12-17": "2026-12-17T11:56:18.289871+00:00"
+    "grade:2026-12-17": "2026-12-17T11:56:18.289871+00:00",
+    "daily:2026-12-17": "2026-12-17T17:39:49.005600+00:00",
+    "hype:americanfootball_nfl:2026-12-18": "2026-12-17T17:39:49.005600+00:00",
+    "card:americanfootball_nfl:2026-12-17:early": "2026-12-17T17:39:49.005600+00:00",
+    "hype:mma_mixed_martial_arts:2026-12-18": "2026-12-17T17:39:49.005600+00:00",
+    "reminder:mma_mixed_martial_arts:2026-12-17": "2026-12-17T17:39:49.005600+00:00"
   },
   "pregame": {
     "13": true,
@@ -730,6 +735,10 @@
     "daily64": {
       "main": "2133264327998087572",
       "last": "2133264333052280930"
+    },
+    "daily65": {
+      "main": "2133618194111938954",
+      "last": "2133618199208096089"
     }
   },
   "parlays_posted": [
@@ -797,7 +806,7 @@
     "americanfootball_nfl|2026-12-10|night"
   ],
   "engage": {
-    "last": "2026-12-13T00:15:31Z",
+    "last": "2026-12-17T17:39:49Z",
     "done": [
       "2117366413358944719",
       "2117388313942274421",
@@ -885,6 +894,7 @@
     "2026-11-07": "UFC Fight Night: Cortes Acosta vs. Walker",
     "2026-11-14": "UFC 334: Gane vs. Hokit",
     "2026-11-21": "UFC Fight Night: Proch\u00e1zka vs. Stirling",
-    "2026-12-05": "UFC Fight Night: Adesanya vs Kopylov"
+    "2026-12-05": "UFC Fight Night: Adesanya vs Kopylov",
+    "2026-12-18": ""
   }
 }
