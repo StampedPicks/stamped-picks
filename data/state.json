@@ -74,7 +74,9 @@
     "card:americanfootball_nfl:2026-12-18:early": "2026-12-18T17:58:20.304314+00:00",
     "hype:mma_mixed_martial_arts:2026-12-19": "2026-12-18T17:58:20.304314+00:00",
     "reminder:mma_mixed_martial_arts:2026-12-18": "2026-12-18T17:58:20.304314+00:00",
-    "whale:americanfootball_nfl:2026-12-18": "2026-12-18T17:58:20.304314+00:00"
+    "whale:americanfootball_nfl:2026-12-18": "2026-12-18T17:58:20.304314+00:00",
+    "card:americanfootball_nfl:2026-12-18:late": "2026-12-18T21:42:18.406546+00:00",
+    "whale:mma_mixed_martial_arts:2026-12-18": "2026-12-18T21:42:18.406546+00:00"
   },
   "pregame": {
     "13": true,
@@ -123,7 +125,8 @@
     "60": true,
     "62": true,
     "64": true,
-    "65": true
+    "65": true,
+    "66": true
   },
   "closed": {
     "13": true,
@@ -161,7 +164,8 @@
     "61": true,
     "62": true,
     "64": true,
-    "65": true
+    "65": true,
+    "66": true
   },
   "live": {
     "13": [
@@ -757,7 +761,7 @@
     },
     "daily66": {
       "main": "2133985242348437670",
-      "last": "2133985245242474679"
+      "last": "2134041596727558553"
     }
   },
   "parlays_posted": [
@@ -825,7 +829,7 @@
     "americanfootball_nfl|2026-12-10|night"
   ],
   "engage": {
-    "last": "2026-12-18T17:58:20Z",
+    "last": "2026-12-18T21:42:18Z",
     "done": [
       "2117366413358944719",
       "2117388313942274421",
