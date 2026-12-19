@@ -77,7 +77,12 @@
     "whale:mma_mixed_martial_arts:2026-12-18": "2026-12-18T21:42:18.406546+00:00",
     "card:americanfootball_nfl:2026-12-18:night": "2026-12-19T00:54:05.095638+00:00",
     "grade:2026-12-19": "2026-12-19T11:04:59.398491+00:00",
-    "card:americanfootball_nfl:2026-12-19:early": "2026-12-19T15:50:47.949840+00:00"
+    "card:americanfootball_nfl:2026-12-19:early": "2026-12-19T15:50:47.949840+00:00",
+    "daily:2026-12-19": "2026-12-19T19:21:51.972825+00:00",
+    "hype:americanfootball_nfl:2026-12-20": "2026-12-19T19:21:51.972825+00:00",
+    "card:americanfootball_nfl:2026-12-19:late": "2026-12-19T19:21:51.972825+00:00",
+    "hype:mma_mixed_martial_arts:2026-12-20": "2026-12-19T19:21:51.972825+00:00",
+    "reminder:mma_mixed_martial_arts:2026-12-19": "2026-12-19T19:21:51.972825+00:00"
   },
   "pregame": {
     "13": true,
@@ -763,6 +768,18 @@
     "daily66": {
       "main": "2133985242348437670",
       "last": "2134041596727558553"
+    },
+    "daily67": {
+      "main": "2134368652573225468",
+      "last": "2134368656645919109"
+    },
+    "americanfootball_nfl|2026-12-19|late": {
+      "main": "2134368674320728218",
+      "last": "2134368674320728218"
+    },
+    "americanfootball_nfl|2026-12-19|late|slate": {
+      "main": "2134368684189896726",
+      "last": "2134368684189896726"
     }
   },
   "parlays_posted": [
@@ -785,7 +802,9 @@
     "americanfootball_nfl|2026-12-06|night",
     "2026-12-06",
     "americanfootball_nfl|2026-12-10|night",
-    "2026-12-10"
+    "2026-12-10",
+    "americanfootball_nfl|2026-12-19|late",
+    "2026-12-19"
   ],
   "injuries": {
     "_last": {
@@ -827,10 +846,11 @@
     "americanfootball_nfl|2026-11-15|night",
     "americanfootball_nfl|2026-11-16|night",
     "americanfootball_nfl|2026-12-06|night",
-    "americanfootball_nfl|2026-12-10|night"
+    "americanfootball_nfl|2026-12-10|night",
+    "americanfootball_nfl|2026-12-19|late"
   ],
   "engage": {
-    "last": "2026-12-19T00:54:05Z",
+    "last": "2026-12-19T19:21:51Z",
     "done": [
       "2117366413358944719",
       "2117388313942274421",
