@@ -79,7 +79,12 @@
     "reminder:mma_mixed_martial_arts:2026-12-19": "2026-12-19T19:21:51.972825+00:00",
     "card:americanfootball_nfl:2026-12-19:night": "2026-12-20T01:13:16.411630+00:00",
     "card:mma_mixed_martial_arts:2026-12-20": "2026-12-20T01:13:16.411630+00:00",
-    "grade:2026-12-20": "2026-12-20T12:42:51.313981+00:00"
+    "grade:2026-12-20": "2026-12-20T12:42:51.313981+00:00",
+    "daily:2026-12-20": "2026-12-20T17:30:34.554473+00:00",
+    "hype:americanfootball_nfl:2026-12-21": "2026-12-20T17:30:34.554473+00:00",
+    "card:americanfootball_nfl:2026-12-20:early": "2026-12-20T17:30:34.554473+00:00",
+    "hype:mma_mixed_martial_arts:2026-12-21": "2026-12-20T17:30:34.554473+00:00",
+    "reminder:mma_mixed_martial_arts:2026-12-20": "2026-12-20T17:30:34.554473+00:00"
   },
   "pregame": {
     "13": true,
@@ -129,7 +134,15 @@
     "62": true,
     "64": true,
     "65": true,
-    "66": true
+    "66": true,
+    "70": true,
+    "71": true,
+    "72": true,
+    "73": true,
+    "74": true,
+    "75": true,
+    "76": true,
+    "77": true
   },
   "closed": {
     "13": true,
@@ -782,6 +795,30 @@
     "americanfootball_nfl|2026-12-19|late|slate": {
       "main": "2134368684189896726",
       "last": "2134368684189896726"
+    },
+    "daily69": {
+      "main": "2134703028271825402",
+      "last": "2134703032898130000"
+    },
+    "americanfootball_nfl|2026-12-20|early": {
+      "main": "2134703047959789963",
+      "last": "2134703094315340257"
+    },
+    "americanfootball_nfl|2026-12-20|early|slate": {
+      "main": "2134703063050957035",
+      "last": "2134703100032164344"
+    },
+    "parlay:2026-12-20-ladder": {
+      "main": "2134703073553428970",
+      "last": "2134703073553428970"
+    },
+    "parlay:2026-12-20-td": {
+      "main": "2134703077752017169",
+      "last": "2134703077752017169"
+    },
+    "parlay:2026-12-20-flyer": {
+      "main": "2134703081967227342",
+      "last": "2134703081967227342"
     }
   },
   "parlays_posted": [
@@ -806,7 +843,9 @@
     "americanfootball_nfl|2026-12-10|night",
     "2026-12-10",
     "americanfootball_nfl|2026-12-19|late",
-    "2026-12-19"
+    "2026-12-19",
+    "americanfootball_nfl|2026-12-20|early",
+    "2026-12-20"
   ],
   "injuries": {
     "_last": {
@@ -849,10 +888,11 @@
     "americanfootball_nfl|2026-11-16|night",
     "americanfootball_nfl|2026-12-06|night",
     "americanfootball_nfl|2026-12-10|night",
-    "americanfootball_nfl|2026-12-19|late"
+    "americanfootball_nfl|2026-12-19|late",
+    "americanfootball_nfl|2026-12-20|early"
   ],
   "engage": {
-    "last": "2026-12-20T01:13:16Z",
+    "last": "2026-12-20T17:30:34Z",
     "done": [
       "2117366413358944719",
       "2117388313942274421",
