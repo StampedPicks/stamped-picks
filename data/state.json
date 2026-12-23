@@ -90,7 +90,9 @@
     "card:americanfootball_nfl:2026-12-22:early": "2026-12-22T15:44:40.289518+00:00",
     "card:americanfootball_nfl:2026-12-22:late": "2026-12-22T21:04:19.990063+00:00",
     "card:americanfootball_nfl:2026-12-22:night": "2026-12-23T01:15:48.975949+00:00",
-    "card:mma_mixed_martial_arts:2026-12-23": "2026-12-23T01:15:48.975949+00:00"
+    "card:mma_mixed_martial_arts:2026-12-23": "2026-12-23T01:15:48.975949+00:00",
+    "grade:2026-12-23": "2026-12-23T14:59:24.141797+00:00",
+    "card:americanfootball_nfl:2026-12-23:early": "2026-12-23T14:59:24.141797+00:00"
   },
   "pregame": {
     "13": true,
