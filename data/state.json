@@ -88,7 +88,9 @@
     "reminder:mma_mixed_martial_arts:2026-12-21": "2026-12-21T19:29:44.056260+00:00",
     "card:mma_mixed_martial_arts:2026-12-22": "2026-12-22T01:45:58.603544+00:00",
     "card:americanfootball_nfl:2026-12-22:early": "2026-12-22T15:44:40.289518+00:00",
-    "card:americanfootball_nfl:2026-12-22:late": "2026-12-22T21:04:19.990063+00:00"
+    "card:americanfootball_nfl:2026-12-22:late": "2026-12-22T21:04:19.990063+00:00",
+    "card:americanfootball_nfl:2026-12-22:night": "2026-12-23T01:15:48.975949+00:00",
+    "card:mma_mixed_martial_arts:2026-12-23": "2026-12-23T01:15:48.975949+00:00"
   },
   "pregame": {
     "13": true,
