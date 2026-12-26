@@ -1,6 +1,5 @@
 {
   "done": {
-    "card:americanfootball_nfl:2026-12-05:late": "2026-12-05T21:36:32.980309+00:00",
     "card:americanfootball_nfl:2026-12-05:night": "2026-12-06T02:43:25.238604+00:00",
     "card:mma_mixed_martial_arts:2026-12-06": "2026-12-06T02:43:25.238604+00:00",
     "daily:2026-12-06": "2026-12-06T19:00:58.301719+00:00",
@@ -110,7 +109,8 @@
     "hype:americanfootball_nfl:2026-12-27": "2026-12-26T20:12:25.134788+00:00",
     "card:americanfootball_nfl:2026-12-26:late": "2026-12-26T20:12:25.134788+00:00",
     "hype:mma_mixed_martial_arts:2026-12-27": "2026-12-26T20:12:25.134788+00:00",
-    "reminder:mma_mixed_martial_arts:2026-12-26": "2026-12-26T20:12:25.134788+00:00"
+    "reminder:mma_mixed_martial_arts:2026-12-26": "2026-12-26T20:12:25.134788+00:00",
+    "card:americanfootball_nfl:2026-12-26:night": "2026-12-26T23:40:41.297593+00:00"
   },
   "pregame": {
     "13": true,
@@ -171,7 +171,8 @@
     "77": true,
     "69": true,
     "80": true,
-    "83": true
+    "83": true,
+    "84": true
   },
   "closed": {
     "13": true,
@@ -403,6 +404,9 @@
       "half"
     ],
     "82": [
+      "half"
+    ],
+    "83": [
       "half"
     ]
   },
@@ -952,7 +956,15 @@
     },
     "daily83": {
       "main": "2136859435414986776",
-      "last": "2136918081452605441"
+      "last": "2136970520281125265"
+    },
+    "americanfootball_nfl|2026-12-26|night": {
+      "main": "2136970499250942304",
+      "last": "2136970515700924737"
+    },
+    "americanfootball_nfl|2026-12-26|night|slate": {
+      "main": "2136970509111742602",
+      "last": "2136970509111742602"
     }
   },
   "parlays_posted": [
@@ -984,11 +996,13 @@
     "americanfootball_nfl|2026-12-24|night",
     "2026-12-24",
     "americanfootball_nfl|2026-12-25|night",
-    "2026-12-25"
+    "2026-12-25",
+    "americanfootball_nfl|2026-12-26|night",
+    "2026-12-26"
   ],
   "injuries": {
     "_last": {
-      "americanfootball_nfl": "2026-12-26T03:14:50Z",
+      "americanfootball_nfl": "2026-12-26T23:40:41Z",
       "icehockey_nhl": "2026-11-01T23:18:05Z",
       "basketball_ncaab": "2026-11-04T02:29:23Z",
       "basketball_nba": "2026-11-05T02:36:56Z"
@@ -1031,10 +1045,11 @@
     "americanfootball_nfl|2026-12-20|early",
     "americanfootball_nfl|2026-12-20|night",
     "americanfootball_nfl|2026-12-24|night",
-    "americanfootball_nfl|2026-12-25|night"
+    "americanfootball_nfl|2026-12-25|night",
+    "americanfootball_nfl|2026-12-26|night"
   ],
   "engage": {
-    "last": "2026-12-26T20:12:25Z",
+    "last": "2026-12-26T23:40:41Z",
     "done": [
       "2117366413358944719",
       "2117388313942274421",
