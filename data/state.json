@@ -470,7 +470,8 @@
     "78",
     "79",
     "80",
-    "81"
+    "81",
+    "82"
   ],
   "recapped": [
     "americanfootball_nfl|2026-11-01",
@@ -492,6 +493,7 @@
     "americanfootball_nfl|2026-12-20|early|slate",
     "americanfootball_nfl|2026-12-20|night",
     "americanfootball_nfl|2026-12-24|night",
+    "americanfootball_nfl|2026-12-25|night",
     "mma_mixed_martial_arts|2026-11-14",
     "mma_mixed_martial_arts|2026-11-21",
     "mma_mixed_martial_arts|2026-12-05"
@@ -937,7 +939,7 @@
     },
     "americanfootball_nfl|2026-12-25|night": {
       "main": "2136604718906696053",
-      "last": "2136661997919879649"
+      "last": "2136766414027379150"
     },
     "americanfootball_nfl|2026-12-25|night|slate": {
       "main": "2136604728004071870",
@@ -982,10 +984,10 @@
       "basketball_ncaab": "2026-11-04T02:29:23Z",
       "basketball_nba": "2026-11-05T02:36:56Z"
     },
-    "2026-12-22": {},
     "2026-12-23": {},
     "2026-12-24": {},
-    "2026-12-25": {}
+    "2026-12-25": {},
+    "2026-12-26": {}
   },
   "whale_promos": {
     "14": {
