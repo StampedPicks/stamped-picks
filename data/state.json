@@ -1,6 +1,5 @@
 {
   "done": {
-    "card:americanfootball_nfl:2026-12-04:night": "2026-12-04T23:49:51.927568+00:00",
     "card:mma_mixed_martial_arts:2026-12-05": "2026-12-05T04:46:36.583999+00:00",
     "grade:2026-12-05": "2026-12-05T13:51:14.032610+00:00",
     "card:americanfootball_nfl:2026-12-05:late": "2026-12-05T21:36:32.980309+00:00",
@@ -106,7 +105,8 @@
     "reminder:mma_mixed_martial_arts:2026-12-25": "2026-12-25T19:14:24.057332+00:00",
     "whale:americanfootball_nfl:2026-12-25": "2026-12-25T19:14:24.057332+00:00",
     "whale:mma_mixed_martial_arts:2026-12-25": "2026-12-25T19:14:24.057332+00:00",
-    "card:americanfootball_nfl:2026-12-25:night": "2026-12-25T23:27:12.751772+00:00"
+    "card:americanfootball_nfl:2026-12-25:night": "2026-12-25T23:27:12.751772+00:00",
+    "card:mma_mixed_martial_arts:2026-12-26": "2026-12-26T03:14:50.758941+00:00"
   },
   "pregame": {
     "13": true,
@@ -396,6 +396,9 @@
     "79": [],
     "81": [
       "half"
+    ],
+    "82": [
+      "half"
     ]
   },
   "announced": [
@@ -466,7 +469,8 @@
     "77",
     "78",
     "79",
-    "80"
+    "80",
+    "81"
   ],
   "recapped": [
     "americanfootball_nfl|2026-11-01",
@@ -933,7 +937,7 @@
     },
     "americanfootball_nfl|2026-12-25|night": {
       "main": "2136604718906696053",
-      "last": "2136604718906696053"
+      "last": "2136661997919879649"
     },
     "americanfootball_nfl|2026-12-25|night|slate": {
       "main": "2136604728004071870",
@@ -973,7 +977,7 @@
   ],
   "injuries": {
     "_last": {
-      "americanfootball_nfl": "2026-12-25T23:27:12Z",
+      "americanfootball_nfl": "2026-12-26T03:14:50Z",
       "icehockey_nhl": "2026-11-01T23:18:05Z",
       "basketball_ncaab": "2026-11-04T02:29:23Z",
       "basketball_nba": "2026-11-05T02:36:56Z"
@@ -1019,7 +1023,7 @@
     "americanfootball_nfl|2026-12-25|night"
   ],
   "engage": {
-    "last": "2026-12-25T23:27:12Z",
+    "last": "2026-12-26T03:14:50Z",
     "done": [
       "2117366413358944719",
       "2117388313942274421",
