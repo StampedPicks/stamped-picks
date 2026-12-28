@@ -101,6 +101,31 @@
      "result": "loss"
     }
    ]
+  },
+  {
+   "week": 8,
+   "monday": "2026-12-28",
+   "stack": 10.0,
+   "status": "climbing",
+   "rungs": [
+    {
+     "sport": "americanfootball_nfl",
+     "event_id": "ca92c191ebf7361ea56f9bbc09a5f51b",
+     "commence_time": "2026-12-29T01:15:00Z",
+     "home": "Detroit Lions",
+     "away": "New York Giants",
+     "market": "totals",
+     "side": "Over",
+     "point": "50.5",
+     "label": "Giants/Lions Over 50.5",
+     "price": 1.95,
+     "book": "fanduel",
+     "kind": "game",
+     "date": "2026-12-28",
+     "stack": 10.0,
+     "result": ""
+    }
+   ]
   }
  ]
 }

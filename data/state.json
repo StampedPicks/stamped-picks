@@ -1,7 +1,5 @@
 {
   "done": {
-    "card:americanfootball_nfl:2026-12-06:night": "2026-12-07T01:06:52.476229+00:00",
-    "card:mma_mixed_martial_arts:2026-12-07": "2026-12-07T01:06:52.476229+00:00",
     "hype:americanfootball_nfl:2026-12-09": "2026-12-08T20:37:13.505263+00:00",
     "card:americanfootball_nfl:2026-12-08:late": "2026-12-08T20:37:13.505263+00:00",
     "hype:mma_mixed_martial_arts:2026-12-09": "2026-12-08T20:37:13.505263+00:00",
@@ -111,7 +109,13 @@
     "card:americanfootball_nfl:2026-12-27:late": "2026-12-27T20:57:01.344117+00:00",
     "hype:mma_mixed_martial_arts:2026-12-28": "2026-12-27T20:57:01.344117+00:00",
     "reminder:mma_mixed_martial_arts:2026-12-27": "2026-12-27T20:57:01.344117+00:00",
-    "card:americanfootball_nfl:2026-12-27:night": "2026-12-28T00:38:58.111330+00:00"
+    "card:americanfootball_nfl:2026-12-27:night": "2026-12-28T00:38:58.111330+00:00",
+    "daily:2026-12-28": "2026-12-28T17:59:27.248411+00:00",
+    "hype:americanfootball_nfl:2026-12-29": "2026-12-28T17:59:27.248411+00:00",
+    "card:americanfootball_nfl:2026-12-28:early": "2026-12-28T17:59:27.248411+00:00",
+    "card:americanfootball_nfl:2026-12-28:night": "2026-12-28T17:59:27.248411+00:00",
+    "hype:mma_mixed_martial_arts:2026-12-29": "2026-12-28T17:59:27.248411+00:00",
+    "reminder:mma_mixed_martial_arts:2026-12-28": "2026-12-28T17:59:27.248411+00:00"
   },
   "pregame": {
     "13": true,
@@ -1044,6 +1048,14 @@
     "americanfootball_nfl|2026-12-27|late|slate": {
       "main": "2137291709889298668",
       "last": "2137347687053771083"
+    },
+    "ladder:8": {
+      "main": "2137609393759818022",
+      "last": "2137609393759818022"
+    },
+    "daily94": {
+      "main": "2137609406132998609",
+      "last": "2137609411178709402"
     }
   },
   "parlays_posted": [
@@ -1133,7 +1145,7 @@
     "americanfootball_nfl|2026-12-27|late"
   ],
   "engage": {
-    "last": "2026-12-28T00:38:58Z",
+    "last": "2026-12-28T17:59:27Z",
     "done": [
       "2117366413358944719",
       "2117388313942274421",
@@ -1223,6 +1235,7 @@
     "2026-11-21": "UFC Fight Night: Proch\u00e1zka vs. Stirling",
     "2026-12-05": "UFC Fight Night: Adesanya vs Kopylov",
     "2026-12-18": "",
-    "2026-12-19": ""
+    "2026-12-19": "",
+    "2026-12-29": ""
   }
 }
