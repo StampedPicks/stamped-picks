@@ -123,7 +123,8 @@
     "hype:americanfootball_nfl:2027-01-01": "2026-12-31T18:56:17.942024+00:00",
     "card:americanfootball_nfl:2026-12-31:late": "2026-12-31T18:56:17.942024+00:00",
     "hype:mma_mixed_martial_arts:2027-01-01": "2026-12-31T18:56:17.942024+00:00",
-    "reminder:mma_mixed_martial_arts:2026-12-31": "2026-12-31T18:56:17.942024+00:00"
+    "reminder:mma_mixed_martial_arts:2026-12-31": "2026-12-31T18:56:17.942024+00:00",
+    "card:americanfootball_nfl:2026-12-31:night": "2026-12-31T23:58:41.267783+00:00"
   },
   "pregame": {
     "13": true,
@@ -189,7 +190,9 @@
     "93": true,
     "85": true,
     "95": true,
-    "96": true
+    "96": true,
+    "99": true,
+    "100": true
   },
   "closed": {
     "13": true,
@@ -1079,7 +1082,9 @@
       "main": "2137954174264541255",
       "last": "2137954178869998069"
     },
-    "mma_mixed_martial_arts|2026-12-30": {}
+    "mma_mixed_martial_arts|2026-12-30": {},
+    "daily99": {},
+    "daily100": {}
   },
   "parlays_posted": [
     "2026-11-01",
@@ -1168,7 +1173,7 @@
     "americanfootball_nfl|2026-12-27|late"
   ],
   "engage": {
-    "last": "2026-12-31T18:56:17Z",
+    "last": "2026-12-31T23:58:41Z",
     "done": [
       "2117366413358944719",
       "2117388313942274421",
